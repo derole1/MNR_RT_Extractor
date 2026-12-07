@@ -5,8 +5,8 @@
         static void Main(string[] args)
         {
             Console.Write("Enter file path: ");
-            //var input = Console.ReadLine();
-            var input = "C:\\Users\\User\\Downloads\\wad_game_all.hdr";
+            var input = Console.ReadLine();
+            //var input = "C:\\Users\\User\\Downloads\\wad_game_all.hdr";
 
             if (input == null)
             {
